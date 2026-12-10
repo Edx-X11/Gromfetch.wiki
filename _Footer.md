@@ -1,0 +1,1 @@
+<sub>gromfetch · [Repository](https://github.com/Edx-X11/Gromfetch) · [Latest release](https://github.com/Edx-X11/Gromfetch/releases/latest) · [Report a problem](https://github.com/Edx-X11/Gromfetch/issues) · GPL-3.0</sub>
